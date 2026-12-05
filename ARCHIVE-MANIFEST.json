@@ -1,0 +1,61 @@
+{
+  "name": "BMSNameTags",
+  "repo": "BMSNameTags",
+  "version": "1.2.3-price-sync",
+  "live": true,
+  "artifact": "artifacts/BMSNameTags.jar",
+  "sha256": "ab30e0271bc6fea17bf0996660fb0f1e9b2ca0dd3c878283d27bceeb2bb135de",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/nametags/BMSNameTags",
+      "source": "G:\\CodexWork\\store-prices-cosmetics-20261202\\name-plugin\\src\\bms\\nametags\\BMSNameTags.java",
+      "sha256": "a8f7a2f45b41715edf968e9ee85de715c40eaa39000be8805cbe2f2a3af6468e",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\name_colors_light_20261201\\src\\bms\\nametags\\BMSNameTags.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\more_name_gradients_20261127\\src\\bms\\nametags\\BMSNameTags.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\bengali_tags_20261127\\src\\bms\\nametags\\BMSNameTags.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\purchasable_tags_20261127\\src\\bms\\nametags\\BMSNameTags.java"
+      ]
+    },
+    {
+      "class": "bms/nametags/Checkout",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\name_colors_light_20261201\\src\\bms\\nametags\\Checkout.java",
+      "sha256": "541e569867ee38c7dc48b583d45a3e4e587906ac601da6f470fb1e5cf4152d87",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\more_name_gradients_20261127\\src\\bms\\nametags\\Checkout.java",
+        "G:\\CodexWork\\store-prices-cosmetics-20261202\\name-plugin\\src\\bms\\nametags\\Checkout.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\bengali_tags_20261127\\src\\bms\\nametags\\Checkout.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\purchasable_tags_20261127\\src\\bms\\nametags\\Checkout.java"
+      ]
+    },
+    {
+      "class": "bms/nametags/CheckoutTests",
+      "source": "G:\\CodexWork\\store-prices-cosmetics-20261202\\name-plugin\\src\\bms\\nametags\\CheckoutTests.java",
+      "sha256": "4878338ce1a2e04613cc6e2d3b1370380b59ec80851ca9a433ffcc05f42f6e29",
+      "alternatives": [
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\name_colors_light_20261201\\src\\bms\\nametags\\CheckoutTests.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\more_name_gradients_20261127\\src\\bms\\nametags\\CheckoutTests.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\bengali_tags_20261127\\src\\bms\\nametags\\CheckoutTests.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\purchasable_tags_20261127\\src\\bms\\nametags\\CheckoutTests.java"
+      ]
+    },
+    {
+      "class": "bms/nametags/CosmeticExpansion",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\name_colors_light_20261201\\src\\bms\\nametags\\CosmeticExpansion.java",
+      "sha256": "3a0224a631a814965f7d5569a8326d383bf1c3349c19b25ef8aa72901e2d7072",
+      "alternatives": [
+        "G:\\CodexWork\\store-prices-cosmetics-20261202\\name-plugin\\src\\bms\\nametags\\CosmeticExpansion.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\more_name_gradients_20261127\\src\\bms\\nametags\\CosmeticExpansion.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\bengali_tags_20261127\\src\\bms\\nametags\\CosmeticExpansion.java",
+        "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\purchasable_tags_20261127\\src\\bms\\nametags\\CosmeticExpansion.java"
+      ]
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\CodexWork\\store-prices-cosmetics-20261202\\staging\\plugins\\BMSNameTags.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

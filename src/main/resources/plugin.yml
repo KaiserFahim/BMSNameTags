@@ -1,0 +1,78 @@
+name: BMSNameTags
+version: 1.2.3-price-sync
+main: bms.nametags.BMSNameTags
+api-version: '26.2'
+depend:
+- PixelProfiler
+- LPC-Pro
+- LuckPerms
+- PlaceholderAPI
+commands:
+  bmstags:
+    description: Buy, equip or remove owned name tags.
+    permission: bms.nametags.use
+permissions:
+  bms.nametags.use:
+    default: true
+  bms.nametags.admin:
+    default: op
+  lpcpro.tag.aura:
+    default: false
+  lpcpro.tag.rag_korla:
+    default: false
+  lpcpro.tag.halay_koilo_ki:
+    default: false
+  lpcpro.tag.duniyay_ki_je_dekhi:
+    default: false
+  lpcpro.tag.ki_ekta_obostha:
+    default: false
+  lpcpro.tag.are_miya:
+    default: false
+  lpcpro.color.red:
+    default: false
+  lpcpro.color.gold:
+    default: false
+  lpcpro.color.yellow:
+    default: false
+  lpcpro.color.green:
+    default: false
+  lpcpro.color.aqua:
+    default: false
+  lpcpro.color.blue:
+    default: false
+  lpcpro.color.light_purple:
+    default: false
+  lpcpro.color.white:
+    default: false
+  lpcpro.color.fire:
+    default: false
+  lpcpro.color.ocean:
+    default: false
+  lpcpro.color.sunset:
+    default: false
+  lpcpro.color.aurora:
+    default: false
+  lpcpro.color.amethyst:
+    default: false
+  lpcpro.color.cherry_blossom:
+    default: false
+  lpcpro.color.emerald:
+    default: false
+  lpcpro.color.frost:
+    default: false
+  lpcpro.color.gold_rush:
+    default: false
+  lpcpro.color.lava:
+    default: false
+  lpcpro.color.moonlight:
+    default: false
+  lpcpro.color.rose_gold:
+    default: false
+  lpcpro.color.neon:
+    default: false
+  lpcpro.color.rainbow:
+    default: false
+  lpcpro.color.cotton_candy:
+    default: false
+  lpcpro.color.tropical:
+    default: false

@@ -1,0 +1,254 @@
+tags:
+  aura:
+    name: Aura
+    price: 200
+    format: <white></white>
+    permission: lpcpro.tag.aura
+    position: after
+  rag_korla:
+    name: রাগ করলা?
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.rag_korla
+  halay_koilo_ki:
+    name: হালায় কইলো কি?
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.halay_koilo_ki
+  duniyay_ki_je_dekhi:
+    name: দুনিয়ায় কী যে দেখি!
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.duniyay_ki_je_dekhi
+  ki_ekta_obostha:
+    name: কী একটা অবস্থা!
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.ki_ekta_obostha
+  are_miya:
+    name: আরে মিয়া
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.are_miya
+  eta_tumi_age_bolba_na:
+    name: এটা তুমি আগে বলবা না?
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.eta_tumi_age_bolba_na
+  tui_ki_nesha_koros:
+    name: তুই কি নেশা করস?
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.tui_ki_nesha_koros
+  always_has_been:
+    name: Always Has Been
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.always_has_been
+  what_the_hellll:
+    name: WHAT THE HELLLL
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.what_the_hellll
+  faaahhh:
+    name: FAAAHHH
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.faaahhh
+  notun_naki:
+    name: নতুন নাকি?
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.notun_naki
+  hoise:
+    name: হইসে?
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.hoise
+  amake_chino:
+    name: আমাকে চিনো?
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.amake_chino
+  accha_babu_kandena:
+    name: আচ্ছা বাবু কাঁদেনা
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.accha_babu_kandena
+  natok_kom_koro_pio:
+    name: নাটক কম করো পিও
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.natok_kom_koro_pio
+  tai_naki:
+    name: তাই নাকি?
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.tai_naki
+  tumi_fail:
+    name: তুমি ফেল
+    price: 200
+    position: after
+    format: <white></white>
+    permission: lpcpro.tag.tumi_fail
+name-colors:
+  red:
+    name: Red
+    price: 100
+    format: <red>
+    permission: lpcpro.color.red
+    material: RED_DYE
+  gold:
+    name: Gold
+    price: 100
+    format: <gold>
+    permission: lpcpro.color.gold
+    material: ORANGE_DYE
+  yellow:
+    name: Yellow
+    price: 100
+    format: <yellow>
+    permission: lpcpro.color.yellow
+    material: YELLOW_DYE
+  green:
+    name: Green
+    price: 100
+    format: <green>
+    permission: lpcpro.color.green
+    material: LIME_DYE
+  aqua:
+    name: Aqua
+    price: 100
+    format: <aqua>
+    permission: lpcpro.color.aqua
+    material: CYAN_DYE
+  blue:
+    name: Blue
+    price: 100
+    format: <blue>
+    permission: lpcpro.color.blue
+    material: BLUE_DYE
+  light_purple:
+    name: Pink
+    price: 100
+    format: <light_purple>
+    permission: lpcpro.color.light_purple
+    material: PINK_DYE
+  white:
+    name: White
+    price: 100
+    format: <white>
+    permission: lpcpro.color.white
+    material: WHITE_DYE
+  fire:
+    name: Fire
+    price: 150
+    format: <gradient:#FF8F7E:#FFC766>
+    permission: lpcpro.color.fire
+    material: BLAZE_POWDER
+  ocean:
+    name: Ocean
+    price: 150
+    format: <gradient:#8AB4FF:#8CF3FF>
+    permission: lpcpro.color.ocean
+    material: HEART_OF_THE_SEA
+  sunset:
+    name: Sunset
+    price: 150
+    format: <gradient:#FFC56B:#FF8F8F:#FF9BF0>
+    permission: lpcpro.color.sunset
+    material: ORANGE_DYE
+  aurora:
+    name: Aurora
+    price: 150
+    format: <gradient:#7DFFD0:#7FD6FF:#C9A3FF>
+    permission: lpcpro.color.aurora
+    material: PRISMARINE_CRYSTALS
+  amethyst:
+    name: Amethyst
+    price: 150
+    format: <gradient:#C9A6FF:#F9BEFF>
+    permission: lpcpro.color.amethyst
+    material: AMETHYST_SHARD
+  cherry_blossom:
+    name: Cherry Blossom
+    price: 150
+    format: <gradient:#FFA6CF:#FFE3F0>
+    permission: lpcpro.color.cherry_blossom
+    material: CHERRY_SAPLING
+  emerald:
+    name: Emerald
+    price: 150
+    format: <gradient:#D0FF8F:#6CF0B4>
+    permission: lpcpro.color.emerald
+    material: EMERALD
+  frost:
+    name: Frost
+    price: 150
+    format: <gradient:#F5FFFF:#9DE8FF:#A9C4FF>
+    permission: lpcpro.color.frost
+    material: BLUE_ICE
+  gold_rush:
+    name: Gold Rush
+    price: 150
+    format: <gradient:#FFF6C2:#FFE07A:#FFC06B>
+    permission: lpcpro.color.gold_rush
+    material: GOLD_INGOT
+  lava:
+    name: Lava
+    price: 150
+    format: <gradient:#FF8A80:#FFB36B:#FFE08A>
+    permission: lpcpro.color.lava
+    material: MAGMA_CREAM
+  moonlight:
+    name: Moonlight
+    price: 150
+    format: <gradient:#CBD6FF:#EFE4FF:#FFFFFF>
+    permission: lpcpro.color.moonlight
+    material: END_STONE
+  rose_gold:
+    name: Rose Gold
+    price: 150
+    format: <gradient:#FFBCC4:#FFE2BD>
+    permission: lpcpro.color.rose_gold
+    material: RAW_GOLD
+  neon:
+    name: Neon
+    price: 150
+    format: <gradient:#8CFFAE:#7DF1F7:#FF9AEA>
+    permission: lpcpro.color.neon
+    material: GLOW_INK_SAC
+  rainbow:
+    name: Rainbow
+    price: 150
+    format: <gradient:#FF8A8A:#FFC27A:#FFF08A:#8CFFA0:#8CD8FF:#C7A3FF>
+    permission: lpcpro.color.rainbow
+    material: NETHER_STAR
+  cotton_candy:
+    name: Cotton Candy
+    price: 150
+    format: <gradient:#FFA8E0:#CDB4FF:#9BE1FF>
+    permission: lpcpro.color.cotton_candy
+    material: PINK_DYE
+  tropical:
+    name: Tropical
+    price: 150
+    format: <gradient:#FFB199:#FFE29A:#8DF0C8>
+    permission: lpcpro.color.tropical
+    material: HORN_CORAL
